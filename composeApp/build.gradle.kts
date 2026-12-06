@@ -68,12 +68,20 @@ compose.desktop {
         mainClass = "io.glimpse.app.MainKt"
 
         nativeDistributions {
-            targetFormats(TargetFormat.Msi, TargetFormat.Exe)
+            targetFormats(TargetFormat.Msi)
             packageName = "Glimpse"
             packageVersion = "1.2.0"
+            description = "微澜 Glimpse — 跨平台社交媒体无损媒体提取与下载工具"
+            vendor = "Glimpse Contributors"
             includeAllModules = true
             windows {
                 iconFile.set(project.file("src/desktopMain/resources/glimpse-icon.ico"))
+                dirChooser = true
+                perUserInstall = true
+                menu = true
+                menuGroup = "Glimpse"
+                shortcut = true
+                upgradeUuid = "b8c4e2f1-6a9d-4c3b-8e7a-2f5d9c1a4b6e"
             }
         }
     }
